@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Home Sign Up</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-section">
+                <img src="logo.png" alt="Logo">
+                <div class="logo-text">
+                    <h2>Find <span>Home</span></h2>
+                    <p>Bring kids home, safely.</p>
+                </div>
+            </div>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="#">Log In</a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="content">
+
+            <!-- Left Side -->
+            <div class="left-panel">
+
+                <h1>
+                    Create Your <span>Find Home</span> Account
+                </h1>
+
+                <p class="description">
+                    Sign up to get started and protect what matters most.
+                    Add your child, generate their QR sticker, and stay
+                    connected for their safety.
+                </p>
+
+                <div class="family-image">
+                    <img src="family.png" alt="Family">
+                </div>
+
+                <div class="features">
+
+                    <div class="feature">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-shield"></i>
+                        </div>
+                        <h4>Secure</h4>
+                        <p>Your child's safety is our priority.</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="icon-box">
+                            <i class="fa-regular fa-message"></i>
+                        </div>
+                        <h4>Connect</h4>
+                        <p>Communicate instantly.</p>
+                    </div>
+
+                    <div class="feature">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <h4>Verify</h4>
+                        <p>Video call to confirm safety.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="form-panel">
+
+                <h2>Sign Up</h2>
+                <p class="sub-text">
+                    Fill in the information below to create your account.
+                </p>
+
+                <form>
+
+                    <div class="row">
+
+                        <div class="input-group">
+                            <label>Full Name (Parent/Guardian)</label>
+                            <div class="input-box">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text"
+                                    placeholder="Enter your full name">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <div class="input-box">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email"
+                                    placeholder="Enter your email address">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="input-group">
+                            <label>Phone Number</label>
+                            <div class="input-box">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                <input type="text"
+                                    placeholder="Enter your phone number">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Password</label>
+                            <div class="input-box">
+                                <i class="fa-solid fa-lock"></i>
+                                <input type="password"
+                                    id="password"
+                                    placeholder="Create a password">
+
+                                <i class="fa-regular fa-eye-slash toggle-password"
+                                    onclick="togglePassword('password', this)"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Confirm Password</label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm your password">
+
+                            <i class="fa-regular fa-eye-slash toggle-password"
+                                onclick="togglePassword('confirmPassword', this)"></i>
+                        </div>
+                    </div>
+
+                    <div class="password-strength">
+                        <span>Password strength:</span>
+                        <span class="weak">Weak</span>
+
+                        <div class="bars">
+                            <span class="active"></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="terms">
+                        <input type="checkbox">
+
+                        <label>
+                            I agree to the
+                            <a href="#">Terms of Service</a>
+                            and
+                            <a href="#">Privacy Policy.</a>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="signup-btn">
+                        Sign Up
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- Mobile Footer -->
+        <div class="mobile-login">
+            Already have an account?
+            <a href="#">Log In</a>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
